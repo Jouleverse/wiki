@@ -82,7 +82,7 @@ wget http://bootnode.jnsdao.com/mirror/jouleverse-node-20260129.tar.gz
 # 检查shasum
 sha256sum jouleverse-node-20260129.tar.gz
 
-# 结果应该是 66f5228b2f0fd6748f053270d98662258a8018a3999549a21fc5132d50cf4b73  jouleverse-node-20260129.tar.gz
+# 结果应该是 0ba52bc34f5e607fdfc0ebdbe66b7a45ceb646de4377c26b8883bebd72eaea9c  jouleverse-node-20260129.tar.gz
 # 这证明软件包未损坏或被篡改。
 
 # 解压缩并更改目录名
