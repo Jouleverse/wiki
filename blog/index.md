@@ -3,6 +3,7 @@
 ### 12月
 
 * 2026.12.13 [Jouleverse CGC会议纪要（2026.12.06）](2026/202612/2026-12-13-CGC20261206-meeting-minutes.md)
+* 2026.12.xx [Jouleverse CGC会议纪要（2026.12.27）](2026/202612/2026-12-xx-CGC20261227-meeting-minutes.md)
 
 ### 11月
 
